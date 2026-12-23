@@ -1,4 +1,4 @@
-const release = "cdcae16b324eac59", assets = {"index.html":"sha256-Y4TiYdup9dfi7Njp7FaJk+mi4xe3sf/VJqgxhm7FMlE=","manifest.webmanifest":"sha256-SeAm+DpdbYw9z+YL25AbuCvW8+qHgeE2U1pgWn9znO0=","apple-touch-icon.png":"sha256-pubbUMGpF9qQIk4/ASratCyDPTRemTEj/jYDbrq7YXY=","icon-192.png":"sha256-haJozQKNGr3FCwE3l2ebLR1/Q1S9zBPneq9md4+xPDc=","icon-512.png":"sha256-GgHKc+ndYhofu1SBkb1m+AETosZzccI0kYEvXp8YQAE=","art-25ee032d2f86bdf6.js":"sha256-Je4DLS+GvfbyahC1wMy8NZhk3/O/8icMFO8RfGz6PA0=","art-6e59e9cb2b5a8abf.js":"sha256-blnpyytair8PS87X+uQK6ft9ULxYSkXaSIkGrsKbKR0=","art-73dc83565db5c9ce.js":"sha256-c9yDVl21yc4Ohr2GBwBsUAb8s9HV2VuWC0XvzdPaUCg="};
+const release = "470a5e8820e57849", assets = {"index.html":"sha256-ZE5Fwxmo7nv3mZAaGancug0w5BCiIs7vEwqXCjdtZ7M=","manifest.webmanifest":"sha256-SeAm+DpdbYw9z+YL25AbuCvW8+qHgeE2U1pgWn9znO0=","apple-touch-icon.png":"sha256-pubbUMGpF9qQIk4/ASratCyDPTRemTEj/jYDbrq7YXY=","icon-192.png":"sha256-haJozQKNGr3FCwE3l2ebLR1/Q1S9zBPneq9md4+xPDc=","icon-512.png":"sha256-GgHKc+ndYhofu1SBkb1m+AETosZzccI0kYEvXp8YQAE=","art-25ee032d2f86bdf6.js":"sha256-Je4DLS+GvfbyahC1wMy8NZhk3/O/8icMFO8RfGz6PA0=","art-6e59e9cb2b5a8abf.js":"sha256-blnpyytair8PS87X+uQK6ft9ULxYSkXaSIkGrsKbKR0=","art-73dc83565db5c9ce.js":"sha256-c9yDVl21yc4Ohr2GBwBsUAb8s9HV2VuWC0XvzdPaUCg="};
 // export-pages.mjs supplies the release ID and the integrity of each exported resource.
 const scope = self.registration.scope;
 const prefix = "wtg:" + scope + ":";
@@ -9,8 +9,9 @@ const resources = new Map(Object.keys(assets).map(name => [
   new URL(name, scope).href, name.startsWith("art-") ? artwork : shell,
 ]));
 
-// Keep the old worker in control until all of its games have closed. A failed
-// download leaves the last complete release available for offline play.
+// This application loads all game code and artwork up front. Claim future
+// navigations only after the complete release has passed its integrity checks.
+// Existing games stay in memory until the page itself is ready to reload.
 async function install() {
   const page = await caches.open(shell);
   const art = await caches.open(artwork);
@@ -27,6 +28,7 @@ async function install() {
       if (!response.ok) throw new Error("Cannot cache " + name);
       await (immutable ? art : page).put(url, response);
     }
+    await self.skipWaiting();
   } catch (error) {
     await caches.delete(shell);
     throw error;
