@@ -1,6 +1,10 @@
 # World Table Games
 
-[게임 열기](https://twentywon.github.io/share/full/) · [World Table Games APK 직접 받기](https://raw.githubusercontent.com/twentywon/hightech-boardgame/android-download/World-Table-Games.apk) · [설치용 QR 코드](https://twentywon.github.io/share/app/qr.png)
+[웹앱 열기](https://twentywon.github.io/share/full/) · [World Table Games APK 직접 받기](https://raw.githubusercontent.com/twentywon/hightech-boardgame/android-download/World-Table-Games.apk) · [설치용 QR 코드](https://twentywon.github.io/share/app/qr.png)
+
+**웹앱 설치**는 게임을 열어 개인 설정에서 선택하세요. iPhone과 iPad에서는 Safari의 공유 메뉴에서 **홈 화면에 추가**를 선택하세요. 처음에는 인터넷 연결이 필요합니다. 설치한 앱에서 오프라인 실행 준비가 완료되면 1인용, AI 대전, 로컬 멀티를 인터넷 없이 즐길 수 있습니다. 온라인 멀티에는 인터넷이 필요합니다. 업데이트는 열려 있는 앱과 게임 탭을 모두 닫은 뒤 적용됩니다.
+
+세부 설정에서 **뒤로**를 누르면 대전 방식과 AI 난이도를 다시 선택합니다. **나가기**는 목록으로 돌아갑니다.
 
 안드로이드 **World Table Games** 설치용 QR을 찍으면 APK를 바로 받습니다. 온라인 멀티를 쓰려면 함께 플레이할 기기를 모두 업데이트하세요.
 
@@ -70,7 +74,7 @@ AI 대전은 쉬움·보통·어려움 중에서 고릅니다. 온라인에서 �
 
 웹에서 자동 재생이 제한된 경우 첫 화면을 누르면 피아노와 콘트라베이스, 브러시 드럼으로 연주한 **Windows on the Square**가 흐릅니다. 게임에 들어가면 장르에 맞는 곡을 들을 수 있습니다. 보드게임에는 잔잔한 음악이, 카드게임에는 긴장감이 감도는 음악이 흐릅니다. 주사위게임에는 경쾌한 리듬을, 퍼즐게임에는 호기심을 자극하는 선율을 넣었습니다. 아케이드와 스포츠에는 각각 다른 빠른 곡을, 오목과 윷놀이 등에는 동양풍 곡을 넣었습니다. 일시정지하면 음악도 멈추고, 게임 목록으로 돌아가면 재즈가 이어집니다.
 
-2026-12-23 · 안드로이드 빌드 1633165 (`kr.worldtable.games.preview`). QR로 설치한 앱은 삭제하지 말고 새 APK를 열어 **업데이트**하세요. [이전 공개 앱](https://twentywon.github.io/share/full/world-table-games.apk)은 별도로 설치되며 4자리 초대를 지원하지 않습니다.
+2026-12-23 · 안드로이드 빌드 1633186 (`kr.worldtable.games.preview`). QR로 설치한 앱은 삭제하지 말고 새 APK를 열어 **업데이트**하세요. [이전 공개 앱](https://twentywon.github.io/share/full/world-table-games.apk)은 별도로 설치되며 4자리 초대를 지원하지 않습니다.
 
 ## 이전 버전 기록
 
