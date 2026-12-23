@@ -1,10 +1,10 @@
 # World Table Games
 
-[웹앱 열기](https://twentywon.github.io/share/full/) · [World Table Games APK 직접 받기](https://raw.githubusercontent.com/twentywon/hightech-boardgame/android-download/World-Table-Games.apk) · [설치용 QR 코드](https://twentywon.github.io/share/app/qr.png)
+[웹앱 열기](https://twentywon.github.io/share/full/) · [World Table Games APK 직접 받기](https://raw.githubusercontent.com/twentywon/hightech-boardgame/android-download/World-Table-Games.apk) · [안드로이드 APK 다운로드 QR 코드](https://twentywon.github.io/share/app/qr.png)
 
 **웹앱 설치**는 게임을 열어 개인 설정에서 선택하세요. iPhone과 iPad에서는 Safari의 공유 메뉴에서 **홈 화면에 추가**를 선택하세요. 처음에는 인터넷 연결이 필요합니다. 설치한 앱에서 오프라인 실행 준비가 완료되면 1인용, AI 대전, 로컬 멀티를 인터넷 없이 즐길 수 있습니다. 온라인 멀티에는 인터넷이 필요합니다. 업데이트는 열려 있는 앱과 게임 탭을 모두 닫은 뒤 적용됩니다.
 
-세부 설정에서 **뒤로**를 누르면 대전 방식과 AI 난이도를 다시 선택합니다. **나가기**는 목록으로 돌아갑니다.
+세부 설정에서 **뒤로**를 누르면 대전 방식과 AI 난이도를 다시 선택할 수 있습니다. 같은 방식으로 다시 들어가면 세부 선택이 유지됩니다. **나가기**는 목록으로 돌아갑니다.
 
 안드로이드 **World Table Games** 설치용 QR을 찍으면 APK를 바로 받습니다. 온라인 멀티를 쓰려면 함께 플레이할 기기를 모두 업데이트하세요.
 
